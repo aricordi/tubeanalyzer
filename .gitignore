@@ -8,3 +8,7 @@ install-p3.py
 chats/
 *.pyc
 __pycache__/
+
+# research engine
+engine/.env
+workspace/
